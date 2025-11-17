@@ -1,2 +1,7 @@
-android/** linguist-vendored
-ios/** linguist-vendored
+# Ignore native platform folders for language stats
+android/** linguist-detectable=false
+ios/** linguist-detectable=false
+
+# (Opsiyonel) Eğer hala C çok çıkıyorsa:
+*.c linguist-vendored
+*.cpp linguist-vendored
