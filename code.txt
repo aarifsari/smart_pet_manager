@@ -1,0 +1,7 @@
+flutter clean
+flutter pub get
+flutter run -d web-server
+
+!!!!!! flutter pub add material_design_icons_flutter
+
+flutter doctor -v
